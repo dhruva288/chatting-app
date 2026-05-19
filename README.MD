@@ -1,1 +1,1 @@
-# Chartting application
+# Chatting application
